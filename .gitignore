@@ -6,3 +6,6 @@
 bin/
 obj/
 *.user
+
+# Visual Studio Code
+.vscode/
