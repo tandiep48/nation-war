@@ -1,0 +1,4 @@
+{
+    "dotnet.suppressSdkInstallView": true,
+    "dotnet.preferCSharpExtension": true
+}

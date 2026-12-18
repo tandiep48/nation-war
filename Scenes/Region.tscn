@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://2suwe1owbqr8"]
+
+[ext_resource type="Script" uid="uid://cuapth0pusu5x" path="res://Scripts/Region.cs" id="1_a3ie8"]
+
+[node name="Region" type="Area2D" unique_id=121409020]
+script = ExtResource("1_a3ie8")
+RegionName = "Region1"
+metadata/_edit_lock_ = true
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1369874340]
+position = Vector2(84, -28)
+color = Color(0.5529412, 0.44705883, 1, 1)
+polygon = PackedVector2Array(-481, -313, -221, -313, -147, -157, -147, -157, -267, -33, -503, -29, -591, -171)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1763529644]
+position = Vector2(-437, -148)
+scale = Vector2(0.685634, 0.74565727)
+polygon = PackedVector2Array(64.174194, -246.76219, 424.42468, -248.10329, 538.188, -52.302856, 366.0845, 108.629, 27.711548, 108.629, -88.96875, -71.07823)

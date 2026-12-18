@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ckvwpxh015q8n"]
+
+[ext_resource type="Script" uid="uid://cxiom01g17kag" path="res://Scripts/Map.cs" id="1_idj7w"]
+[ext_resource type="PackedScene" uid="uid://2suwe1owbqr8" path="res://Scenes/Region.tscn" id="1_r150o"]
+
+[node name="Node2D" type="Node2D" unique_id=1253132936]
+script = ExtResource("1_idj7w")
+
+[node name="Region" parent="." unique_id=121409020 instance=ExtResource("1_r150o")]
+position = Vector2(595, 423)
+RegionName = "Region 1"
+
+[node name="Region2" parent="." unique_id=814597230 instance=ExtResource("1_r150o")]
+position = Vector2(1108, 403)
+RegionName = "Region 2"
+
+[node name="Region3" parent="." unique_id=1504734350 instance=ExtResource("1_r150o")]
+position = Vector2(808, 730)
+RegionName = "Region 3"
