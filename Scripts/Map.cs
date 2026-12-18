@@ -4,6 +4,7 @@ namespace NationWar
 {
 	public partial class Map : Node2D
 	{
+		[Export] public Label SelectionLabel { get; set; }
 		private Region? _selected;
 		public override void _Ready()
 		{
@@ -24,6 +25,7 @@ namespace NationWar
 			}
 			_selected = region;
 			region.SetSelected(true);
+			SelectionLabel.Text = region.RegionName;
 		}
 	}
 }

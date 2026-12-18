@@ -20,22 +20,22 @@ Engine: Godot 4 (.NET) · Language: C# · Editor: VS Code · Targets: Windows, L
 - [x] Install .NET SDK and Godot 4 (.NET build)
 - [x] VS Code (RPM) with C# extension installed
 - [x] Hello-world C# script prints in `_Ready()`
-- [ ] Create clean game project, `git init`, add `.gitignore`, push to GitHub
-- [ ] Copy `ROADMAP.md` and `DEVLOG.md` into the project root
+- [x] Create clean game project, `git init`, add `.gitignore`, push to GitHub
+- [x] Copy `ROADMAP.md` and `DEVLOG.md` into the project root
 
 **Done when:** F5 runs the project and the C# script prints to the output panel.
 
 ## M1 · Godot basics
-- [ ] Finish the official "Your first 2D game" tutorial (C# tabs) in a scratch project
+- [x] Finish the official "Your first 2D game" tutorial (C# tabs) in a scratch project
 - [ ] Try one signal, one `Control` layout (VBox/HBox/Margin), one `Resource` class, one Autoload
 
 **Done when:** I can explain nodes, scenes, signals and Resources in my own words.
 
 ## M2 · Clickable map
-- [ ] Placeholder map image (flat colors are fine)
-- [ ] 5 clickable regions (Polygon2D or Area2D with CollisionPolygon2D)
-- [ ] Hover highlight and selected highlight
-- [ ] Name label for the selected region
+- [x] Placeholder map image (flat colors are fine)
+- [x] 5 clickable regions (Polygon2D or Area2D with CollisionPolygon2D)
+- [x] Hover highlight and selected highlight
+- [x] Name label for the selected region
 
 **Done when:** clicking a region selects it and shows its name.
 

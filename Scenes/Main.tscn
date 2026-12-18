@@ -3,8 +3,10 @@
 [ext_resource type="Script" uid="uid://cxiom01g17kag" path="res://Scripts/Map.cs" id="1_idj7w"]
 [ext_resource type="PackedScene" uid="uid://2suwe1owbqr8" path="res://Scenes/Region.tscn" id="1_r150o"]
 
-[node name="Node2D" type="Node2D" unique_id=1253132936]
+[node name="Main" type="Node2D" unique_id=1253132936 node_paths=PackedStringArray("SelectionLabel")]
+scale = Vector2(0.5395711, 0.6906453)
 script = ExtResource("1_idj7w")
+SelectionLabel = NodePath("CanvasLayer/Label")
 
 [node name="Region" parent="." unique_id=121409020 instance=ExtResource("1_r150o")]
 position = Vector2(595, 423)
@@ -17,3 +19,17 @@ RegionName = "Region 2"
 [node name="Region3" parent="." unique_id=1504734350 instance=ExtResource("1_r150o")]
 position = Vector2(808, 730)
 RegionName = "Region 3"
+
+[node name="Region4" parent="." unique_id=451754391 instance=ExtResource("1_r150o")]
+position = Vector2(1336, 795)
+RegionName = "Region 4"
+
+[node name="Region5" parent="." unique_id=862945783 instance=ExtResource("1_r150o")]
+position = Vector2(318, 869)
+RegionName = "Region 5"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1451415201]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=765368876]
+offset_right = 327.0
+offset_bottom = 84.0
